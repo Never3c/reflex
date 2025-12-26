@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 60px;
+}
+
+#box {
+  width: 200px;
+  height: 200px;
+  background: red;
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#box.ready {
+  background: green;
+}
+
+#timer {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: -10px;
+}
