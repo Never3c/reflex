@@ -21,12 +21,12 @@ function startGame() {
   waiting = true;
   result.textContent = "Vänta..."
   timerDisplay.textContent = "Timer: 0 ms";
-  stopTimer(); // ensure no old timer is running
+  stopTimer();
 
   box.classList.remove("ready");
   box.textContent = "Vänta...";
 
-  const delay = Math.random() * 3000 + 1000; // 1–4 sec
+  const delay = Math.random() * 3000 + 1000; 
   setTimeout(() => {
     box.classList.add("ready");
     box.textContent = "Klicka!";
@@ -45,7 +45,8 @@ box.addEventListener("click", () => {
   const reaction = Date.now() - startTime;
   stopTimer();
   result.textContent = `Din reaktionstid: ${reaction} ms 👏`;
-  startGame(); // reset + start new round
+  startGame(); 
 });
 
 startGame();
+
